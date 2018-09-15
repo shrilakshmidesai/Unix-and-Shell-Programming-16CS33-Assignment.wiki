@@ -2,17 +2,17 @@ Welcome to the Unix-and-Shell-Programming-16CS33-Assignment wiki!
 
 ### Command name : 
 ntfstruncate -f 
+
 ntfstruncate -l
 
 ### Description : 
 ntfstruncate  truncates (or extends) a specified attribute belonging to a file or directory, to a specified length.
 
 -f, --force
-
-              This  will  override some sensible defaults.
+This  will  override some sensible defaults.
 
 -l     
-              Display licensing information.
+ Display licensing information.
 
 
 
