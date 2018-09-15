@@ -9,9 +9,11 @@ ntfstruncate -l
 ntfstruncate  truncates (or extends) a specified attribute belonging to a file or directory, to a specified length.
 
 -f, --force
+
 This  will  override some sensible defaults.
 
--l     
+-l 
+    
  Display licensing information.
 
 
